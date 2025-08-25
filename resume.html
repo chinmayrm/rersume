@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shrish Sudhir Inamdar - Resume</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .resume-container {
+            width: 21cm; /* A4 width */
+            height: 29.7cm; /* A4 height */
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            padding: 1.5cm;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        /* Header Styles */
+        .header {
+            text-align: center;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #2c5aa0;
+        }
+        
+        .name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2c5aa0;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .contact-info {
+            font-size: 11px;
+            color: #666;
+        }
+        
+        /* Section Styles */
+        .section {
+            margin-bottom: 15px;
+        }
+        
+        .section-title {
+            font-size: 14px;
+            font-weight: bold;
+            color: #2c5aa0;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 3px;
+        }
+        
+        /* Summary Section */
+        .summary {
+            text-align: justify;
+            font-size: 11px;
+            margin-bottom: 15px;
+        }
+        
+        /* Experience Section */
+        .experience-item {
+            margin-bottom: 12px;
+        }
+        
+        .job-title {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 12px;
+        }
+        
+        .company {
+            font-style: italic;
+            color: #7f8c8d;
+            font-size: 11px;
+            margin-bottom: 5px;
+        }
+        
+        .company-bold {
+            font-weight: bold;
+            font-style: italic;
+            color: #2c3e50;
+            font-size: 11px;
+            margin-bottom: 5px;
+        }
+        
+        /* Education Section */
+        .education-item {
+            margin-bottom: 10px;
+            page-break-inside: avoid;
+        }
+        
+        .degree {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 12px;
+        }
+        
+        .institution {
+            font-style: italic;
+            font-size: 11px;
+        }
+        
+        .details {
+            font-size: 11px;
+            margin-top: 3px;
+        }
+        
+        /* Project Section */
+        .project-item {
+            margin-bottom: 12px;
+            page-break-inside: avoid;
+        }
+        
+        .project-title {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 12px;
+        }
+        
+        .project-points {
+            font-size: 11px;
+            padding-left: 15px;
+        }
+        
+        .project-points li {
+            margin-bottom: 4px;
+            list-style-type: disc;
+        }
+        
+        /* Skills Section */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 5px;
+        }
+        
+        .skill {
+            background-color: #f0f5ff;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 10px;
+            border: 1px solid #d0ddf0;
+        }
+        
+        /* Others Section */
+        .others-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .others-column {
+            flex: 1;
+            min-width: 40%;
+        }
+        
+        /* Lists */
+        ul {
+            padding-left: 15px;
+        }
+        
+        ul li {
+            margin-bottom: 5px;
+            font-size: 11px;
+        }
+        
+        /* Print Styles */
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            
+            .resume-container {
+                box-shadow: none;
+                padding: 1.5cm;
+                width: 100%;
+                height: 100%;
+            }
+            
+            .no-print {
+                display: none;
+            }
+        }
+        
+        /* Button Styles */
+        .button-container {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+        
+        .btn {
+            background-color: #2c5aa0;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            margin-left: 10px;
+            transition: background-color 0.3s;
+        }
+        
+        .btn:hover {
+            background-color: #1e3c72;
+        }
+        
+        /* Two-column layout for some sections */
+        .two-columns {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .column {
+            flex: 1;
+        }
+        
+        .subsection-title {
+            font-size: 12px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin: 10px 0 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- Header Section -->
+        <div class="header">
+            <h1 class="name">SHRISH SUDHIR INAMDAR</h1>
+            <div class="contact-info">
+                Chandra layout, Vijaynagar Bengaluru, India 560040 | 9113203735 | shrishinamdar025@gmail.com
+            </div>
+        </div>
+        
+        <!-- Summary Section -->
+        <div class="section">
+            <p class="summary">
+                Trainee with a solid foundation in data analysis and proficiency in C++, Java, and Python. 
+                Demonstrates eagerness to contribute to team projects and tackle real-world challenges using technical skills. 
+                Proven ability to learn quickly and adapt to new technologies. Committed to delivering high-quality results 
+                in a collaborative environment.
+            </p>
+        </div>
+        
+        <!-- Education Section -->
+        <div class="section">
+            <h2 class="section-title">EDUCATION AND TRAINING</h2>
+            <div class="education-item">
+                <div class="degree">Bachelor of Engineering</div>
+                <div class="institution">Basaveshwar Engineering College - Bagalkote</div>
+                <div class="details">CGPA – 6.17</div>
+            </div>
+            
+            <div class="education-item">
+                <div class="degree">Pre-University Education</div>
+                <div class="institution">Sanmarg PU College - Gadag</div>
+                <div class="details">Percentage: 70% </div>
+            </div>
+            
+            <div class="education-item">
+                <div class="degree">Secondary School</div>
+                <div class="institution">KLE Society CBSE School - Gadag</div>
+                <div class="details">CGPA – 8.8</div>
+            </div>
+        </div>
+        
+        <!-- Experience Section -->
+        <div class="section">
+            <h2 class="section-title">EXPERIENCE</h2>
+            <div class="experience-item">
+                <div class="job-title">Trainee</div>
+                <div class="company-bold">Sovanna Technologies - Bagalkot, IN</div>
+                <p class="details">
+                    Enthusiastic and motivated trainee, eager to learn and contribute in a professional environment. 
+                    With a strong academic foundation and a passion for continuous growth, aiming to apply knowledge and 
+                    develop practical skills in real-world scenarios.
+                </p>
+            </div>
+        </div>
+        
+        <!-- Projects Section -->
+        <div class="section">
+            <h2 class="section-title">PROJECTS</h2>
+            
+            <div class="project-item">
+                <div class="project-title">Lumpy Skin Diseases Detection using Machine Learning</div>
+                <ul class="project-points">
+                    <li>Team Lead for Technical Project</li>
+                    <li>Developed a machine learning model to detect and classify lumpy skin diseases in cattle with 92% accuracy</li>
+                    <li>Implemented image processing techniques to analyze skin lesions and identify disease patterns</li>
+                </ul>
+            </div>
+            
+            <div class="project-item">
+                <div class="project-title">Under Ground Cable Fault Detection using IoT</div>
+                <ul class="project-points">
+                    <li>Designed an IoT-based system to detect and locate faults in underground power cables in real-time</li>
+                    <li>Integrated sensors and wireless communication modules to provide accurate fault location data to maintenance teams</li>
+                </ul>
+            </div>
+            
+            <div class="project-item">
+                <div class="project-title">E-Learning Platform with Doubt Support</div>
+                <ul class="project-points">
+                    <li>Created a comprehensive e-learning platform with integrated doubt resolution system for enhanced student learning experience</li>
+                    <li>Implemented real-time chat functionality and automated response system for common queries</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Skills Section -->
+        <div class="section">
+            <h2 class="section-title">SKILLS</h2>
+            <div class="skills-container">
+                <span class="skill">C/C++</span>
+                <span class="skill">Java</span>
+                <span class="skill">Python</span>
+                <span class="skill">SQL</span>
+                <span class="skill">DBMS</span>
+                <span class="skill">Machine Learning</span>
+                <span class="skill">Data Analysis</span>
+                <span class="skill">IoT</span>
+                <span class="skill">Presentation skills</span>
+                <span class="skill">Problem solving</span>
+                <span class="skill">Time management</span>
+                <span class="skill">Team communication</span>
+            </div>
+        </div>
+        
+        <!-- Others Section -->
+        <div class="section">
+            <h2 class="section-title">OTHER INFORMATION</h2>
+            <div class="two-columns">
+                <div class="column">
+                    <!-- Certifications -->
+                    <h3 class="subsection-title">CERTIFICATIONS</h3>
+                    <ul>
+                        <li>Introduction to Machine Learning Course, NPTEL</li>
+                        <li>Social Networks Course, NPTEL</li>
+                        <li>Certified Associate in C, Cpp and Python, Spoken Tutorial IIT Bombay</li>
+                        <li>Certified Associate Ethical Hacking Workshop IIT Bombay</li>
+                        <li>Android app using Kotlin, IIT Bombay</li>
+                    </ul>
+                </div>
+                
+                <div class="column">
+                    <!-- Activities & Interests -->
+                    <h3 class="subsection-title">ACTIVITIES & INTERESTS</h3>
+                    <ul>
+                        <li>Member of College Technical Club – Participated in coding challenges and project exhibitions</li>
+                        <li>Volunteer at College Fest – Assisted in organizing cultural and technical events</li>
+                        <li>Front-end Development</li>
+                        <li>Data Analysis</li>
+                        <li>Cloud Engineering</li>
+                        <li>Artificial Intelligence</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Buttons for actions -->
+    <div class="button-container no-print">
+        <button class="btn" onclick="window.print()">Print Resume</button>
+    </div>
+
+    <script>
+        // Function to handle PDF download
+        function downloadAsPDF() {
+            window.print();
+        }
+        
+        // Add page break support for printing
+        document.addEventListener('DOMContentLoaded', function() {
+            // Ensure the page is properly formatted for A4
+            const style = document.createElement('style');
+            style.innerHTML = `
+                @media print {
+                    @page {
+                        size: A4;
+                        margin: 0;
+                    }
+                    body, html, .resume-container {
+                        width: 21cm;
+                        height: 29.7cm;
+                    }
+                }
+            `;
+            document.head.appendChild(style);
+        });
+    </script>
+</body>
+</html>
